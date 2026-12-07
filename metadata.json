@@ -1,0 +1,6 @@
+{
+  "name": "Math Quiz",
+  "description": "Offline educational math quiz game for kids with addition, subtraction, multiplication, division, and mixed challenges across three difficulty levels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

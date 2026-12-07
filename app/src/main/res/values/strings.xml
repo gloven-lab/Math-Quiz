@@ -1,0 +1,96 @@
+<resources>
+    <string name="app_name">Math Quiz</string>
+
+    <!-- Home Screen -->
+    <string name="home_subtitle">Pick a level and start playing</string>
+    <string name="home_total_stars">%1$d Stars</string>
+    <string name="home_difficulty_title">Difficulty Level</string>
+    <string name="home_modes_title">Practice Modes</string>
+    <string name="home_best_score">Best: %1$d/10</string>
+    <string name="home_not_played">New!</string>
+    <string name="home_privacy_footer">100% Offline • Zero Ads • Kid-Safe Privacy</string>
+
+    <!-- Difficulty Levels -->
+    <string name="difficulty_beginner">Beginner</string>
+    <string name="difficulty_beginner_hint">Numbers 1–20</string>
+    <string name="difficulty_intermediate">Intermediate</string>
+    <string name="difficulty_intermediate_hint">Numbers up to 99</string>
+    <string name="difficulty_master">Master</string>
+    <string name="difficulty_master_hint">Big Challenges</string>
+
+    <!-- Practice Modes -->
+    <string name="mode_addition">Addition</string>
+    <string name="mode_addition_desc">Add numbers together</string>
+    <string name="mode_subtraction">Subtraction</string>
+    <string name="mode_subtraction_desc">Take numbers away</string>
+    <string name="mode_multiplication">Multiplication</string>
+    <string name="mode_multiplication_desc">Times tables practice</string>
+    <string name="mode_division">Division</string>
+    <string name="mode_division_desc">Equal sharing puzzles</string>
+    <string name="mode_mixed">Mixed Challenge</string>
+    <string name="mode_mixed_desc">All 4 math adventures</string>
+
+    <!-- Quiz Screen -->
+    <string name="quiz_question_counter">Question %1$d of %2$d</string>
+    <string name="quiz_score_badge">%1$d Correct</string>
+    <string name="quiz_feedback_correct">Awesome! That is correct!</string>
+    <string name="quiz_feedback_wrong">Nice try! The answer is %1$d</string>
+    <string name="quiz_exit_title">Leave Quiz?</string>
+    <string name="quiz_exit_message">Your current round progress will not be saved.</string>
+    <string name="quiz_exit_confirm">Leave</string>
+    <string name="quiz_exit_cancel">Keep Playing</string>
+
+    <!-- Results Screen -->
+    <string name="results_title_3_stars">Math Superstar!</string>
+    <string name="results_title_2_stars">Great Job!</string>
+    <string name="results_title_1_star">Good Effort!</string>
+    <string name="results_title_0_stars">Keep Practicing!</string>
+    <string name="results_new_best">New High Score!</string>
+    <string name="results_score_value">%1$d / %2$d</string>
+    <string name="results_accuracy_label">Accuracy</string>
+    <string name="results_accuracy_value">%1$d%%</string>
+    <string name="results_time_label">Time</string>
+    <string name="results_time_value">%1$ds</string>
+    <string name="results_stars_label">Stars Earned</string>
+    <string name="results_play_again">Play Again</string>
+    <string name="results_back_home">Choose Another Mode</string>
+
+    <!-- History Screen -->
+    <string name="history_title">Score History</string>
+    <string name="history_total_rounds">Rounds</string>
+    <string name="history_total_stars">Total Stars</string>
+    <string name="history_best_accuracy">Best Score</string>
+    <string name="history_filter_all">All</string>
+    <string name="history_empty_title">No Quizzes Yet</string>
+    <string name="history_empty_subtitle">Finish a 10-question round to earn stars and see your scores here.</string>
+    <string name="history_clear_title">Clear All Scores?</string>
+    <string name="history_clear_message">This removes your saved quiz history and stars on this device.</string>
+    <string name="history_clear_confirm">Clear</string>
+    <string name="history_clear_cancel">Cancel</string>
+
+    <!-- Privacy Screen -->
+    <string name="privacy_title">Privacy &amp; Safety</string>
+    <string name="privacy_hero_title">Built for Kids &amp; Families</string>
+    <string name="privacy_hero_subtitle">Math Quiz is designed to comply with the Google Play Families Policy.</string>
+    <string name="privacy_point_1_title">Zero Data Collection</string>
+    <string name="privacy_point_1_desc">We do not collect, store, or share any personal information such as names, emails, photos, location, or device identifiers.</string>
+    <string name="privacy_point_2_title">100% Offline &amp; Zero Permissions</string>
+    <string name="privacy_point_2_desc">This app works completely offline and requests zero Android system permissions. Nothing ever leaves your device.</string>
+    <string name="privacy_point_3_title">No Ads &amp; No External Links</string>
+    <string name="privacy_point_3_desc">There are zero advertisements, zero tracking SDKs, zero in-app purchases, and zero external web links.</string>
+    <string name="privacy_point_4_title">Local Device Storage Only</string>
+    <string name="privacy_point_4_desc">Your quiz scores and earned stars stay strictly inside this device and can be cleared anytime from Score History.</string>
+    <string name="privacy_version_footer">Math Quiz v2.0.0 • Offline Edition</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_back">Go back</string>
+    <string name="cd_history">Open score history</string>
+    <string name="cd_privacy">Open privacy disclosure</string>
+    <string name="cd_clear_history">Clear score history</string>
+    <string name="cd_hero_illustration">Colorful math numbers and stars</string>
+    <string name="cd_trophy_illustration">Golden celebration trophy</string>
+    <string name="cd_star_earned">Earned star</string>
+    <string name="cd_star_unearned">Empty star</string>
+    <string name="cd_correct_icon">Correct answer</string>
+    <string name="cd_wrong_icon">Incorrect answer</string>
+</resources>
